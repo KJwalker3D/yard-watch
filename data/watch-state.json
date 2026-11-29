@@ -1,7 +1,7 @@
 {
   "games": {
     "10532889402": {
-      "playing": 0,
+      "playing": 1,
       "favorites": 213,
       "up": 45,
       "down": 6
@@ -54,7 +54,7 @@
   "dcl": {
     "bloomgarden.dcl.eth": {
       "users": 0,
-      "likes": 38,
+      "likes": 39,
       "dislikes": 3,
       "favorites": 47,
       "deployedAt": "2026-10-16T19:49:42.365Z"
