@@ -54,16 +54,16 @@
   "dcl": {
     "bloomgarden.dcl.eth": {
       "users": 0,
-      "likes": 40,
+      "likes": 41,
       "dislikes": 3,
-      "favorites": 51,
+      "favorites": 52,
       "deployedAt": "2026-10-16T19:49:42.365Z"
     },
     "cleantheclub.dcl.eth": {
       "users": 0,
       "likes": 15,
       "dislikes": 4,
-      "favorites": 15,
+      "favorites": 16,
       "deployedAt": "2026-08-24T11:19:00.401Z"
     }
   }
