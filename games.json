@@ -6,9 +6,10 @@
     { "name": "Moody 8 Ball", "universeId": 7494613974, "slug": "moody-8-ball", "newBy": "datastore" },
     { "name": "Fat Head Football Cup", "universeId": 10292498332, "slug": "fat-head-football", "newBy": "datastore" },
     { "name": "Six Petals", "universeId": 10772591818, "slug": "six-petals", "newBy": "datastore" },
-    { "name": "Lift a Lemon", "universeId": 10767677978, "slug": "lift-a-lemon", "newBy": "datastore" }
+    { "name": "Lift a Lemon", "universeId": 10767677978, "slug": "lift-a-lemon", "newBy": "datastore" },
+    { "name": "Cryptid Academy", "universeId": 10787721924, "slug": "cryptid-academy", "newBy": "datastore" }
   ],
-  "dclWorlds": ["cleantheclub.dcl.eth", "bloomgarden.dcl.eth"],
+  "dclWorlds": ["cleantheclub.dcl.eth", "bloomgarden.dcl.eth", "afkj.dcl.eth"],
   "ugcItems": [
     { "name": "Fishbone Necklace", "assetId": 131452887907566 }
   ]
