@@ -41,6 +41,12 @@
       "favorites": 14,
       "up": 7,
       "down": 2
+    },
+    "10787721924": {
+      "playing": 0,
+      "favorites": 0,
+      "up": 0,
+      "down": 0
     }
   },
   "items": {
@@ -53,7 +59,7 @@
   },
   "dcl": {
     "bloomgarden.dcl.eth": {
-      "users": 1,
+      "users": 0,
       "likes": 44,
       "dislikes": 3,
       "favorites": 55,
@@ -65,6 +71,13 @@
       "dislikes": 4,
       "favorites": 16,
       "deployedAt": "2026-08-24T11:19:00.401Z"
+    },
+    "afkj.dcl.eth": {
+      "users": 0,
+      "likes": 3,
+      "dislikes": 0,
+      "favorites": 6,
+      "deployedAt": "2026-12-11T15:52:27.216Z"
     }
   }
 }
