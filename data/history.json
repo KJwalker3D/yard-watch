@@ -1025,6 +1025,15 @@
       "upVotes": 46,
       "downVotes": 7,
       "updated": "2026-12-14T21:38:13.52Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "visits": 3793,
+      "playing": 0,
+      "favorites": 217,
+      "upVotes": 46,
+      "downVotes": 7,
+      "updated": "2026-12-14T21:38:13.52Z"
     }
   ],
   "10178558218": [
@@ -2047,6 +2056,15 @@
     },
     {
       "at": "2026-12-16T02:37:16.745Z",
+      "visits": 485,
+      "playing": 0,
+      "favorites": 4,
+      "upVotes": 4,
+      "downVotes": 1,
+      "updated": "2026-08-18T19:40:02.209Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
       "visits": 485,
       "playing": 0,
       "favorites": 4,
@@ -3081,6 +3099,15 @@
       "upVotes": 44,
       "downVotes": 8,
       "updated": "2026-11-28T04:31:19.08Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "visits": 16124,
+      "playing": 0,
+      "favorites": 263,
+      "upVotes": 44,
+      "downVotes": 8,
+      "updated": "2026-11-28T04:31:19.08Z"
     }
   ],
   "7494613974": [
@@ -4103,6 +4130,15 @@
     },
     {
       "at": "2026-12-16T02:37:16.745Z",
+      "visits": 528,
+      "playing": 0,
+      "favorites": 7,
+      "upVotes": 6,
+      "downVotes": 1,
+      "updated": "2026-07-23T14:27:18.765Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
       "visits": 528,
       "playing": 0,
       "favorites": 7,
@@ -5137,6 +5173,15 @@
       "upVotes": 7,
       "downVotes": 2,
       "updated": "2026-06-16T02:28:14.729Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "visits": 1539,
+      "playing": 0,
+      "favorites": 9,
+      "upVotes": 7,
+      "downVotes": 2,
+      "updated": "2026-06-16T02:28:14.729Z"
     }
   ],
   "dcl:bloomgarden.dcl.eth": [
@@ -6164,6 +6209,15 @@
       "dislikes": 3,
       "favorites": 55,
       "users": 1,
+      "deployedAt": "2026-10-16T19:49:42.365Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "title": "Bloom Garden",
+      "likes": 44,
+      "dislikes": 3,
+      "favorites": 55,
+      "users": 0,
       "deployedAt": "2026-10-16T19:49:42.365Z"
     }
   ],
@@ -7193,6 +7247,15 @@
       "favorites": 16,
       "users": 0,
       "deployedAt": "2026-08-24T11:19:00.401Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "title": "Clean The Club",
+      "likes": 15,
+      "dislikes": 4,
+      "favorites": 16,
+      "users": 0,
+      "deployedAt": "2026-08-24T11:19:00.401Z"
     }
   ],
   "10772591818": [
@@ -7648,6 +7711,15 @@
     },
     {
       "at": "2026-12-16T02:37:16.745Z",
+      "visits": 133,
+      "playing": 0,
+      "favorites": 5,
+      "upVotes": 2,
+      "downVotes": 1,
+      "updated": "2026-10-31T14:38:38.094Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
       "visits": 133,
       "playing": 0,
       "favorites": 5,
@@ -8115,6 +8187,37 @@
       "upVotes": 7,
       "downVotes": 2,
       "updated": "2026-10-09T23:21:24.613Z"
+    },
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "visits": 1489,
+      "playing": 0,
+      "favorites": 14,
+      "upVotes": 7,
+      "downVotes": 2,
+      "updated": "2026-10-09T23:21:24.613Z"
+    }
+  ],
+  "10787721924": [
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "visits": 0,
+      "playing": 0,
+      "favorites": 0,
+      "upVotes": 0,
+      "downVotes": 0,
+      "updated": "2026-12-16T20:04:17.013Z"
+    }
+  ],
+  "dcl:afkj.dcl.eth": [
+    {
+      "at": "2026-12-17T09:39:00.434Z",
+      "title": "Cryptid Academy",
+      "likes": 3,
+      "dislikes": 0,
+      "favorites": 6,
+      "users": 0,
+      "deployedAt": "2026-12-11T15:52:27.216Z"
     }
   ]
 }
